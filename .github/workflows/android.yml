@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'DAYFLOW-Android-Source-3.zip'
+      - 'DAYFLOW-NEXORA-0.3.0-Source.zip'
       - '.github/workflows/android.yml'
 
 jobs:
@@ -18,7 +18,7 @@ jobs:
       - name: Extract project
         run: |
           mkdir extracted
-          unzip -q DAYFLOW-Android-Source-3.zip -d extracted
+          unzip -q DAYFLOW-NEXORA-0.3.0-Source.zip -d extracted
           PROJECT_DIR=$(dirname "$(find extracted -name settings.gradle.kts -print -quit)")
           cp -a "$PROJECT_DIR"/. .
 
